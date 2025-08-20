@@ -1,0 +1,46 @@
+{
+  "id": 1,
+  "name": "John Doe",
+  "email": "john@example.com",
+  "isActive": true,
+  "profile": {
+    "age": 30,
+    "avatar": "https://example.com/avatar.jpg",
+    "bio": "Full-stack developer with 5+ years of experience",
+    "location": {
+      "city": "San Francisco",
+      "country": "USA",
+      "coordinates": {
+        "lat": 37.7749,
+        "lng": -122.4194
+      }
+    }
+  },
+  "tags": ["developer", "typescript", "react"],
+  "projects": [
+    {
+      "id": 101,
+      "name": "Project Alpha",
+      "status": "completed",
+      "technologies": ["React", "TypeScript", "Node.js"]
+    },
+    {
+      "id": 102,
+      "name": "Project Beta",
+      "status": "in-progress",
+      "technologies": ["Vue", "Python", "PostgreSQL"]
+    }
+  ],
+  "settings": {
+    "theme": "dark",
+    "notifications": {
+      "email": true,
+      "push": false,
+      "sms": true
+    },
+    "privacy": {
+      "profileVisible": true,
+      "showEmail": false
+    }
+  }
+}

@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "name": "Laptop Pro",
+    "price": 1299.99,
+    "category": "Electronics",
+    "inStock": true,
+    "specifications": {
+      "cpu": "Intel i7",
+      "ram": "16GB",
+      "storage": "512GB SSD",
+      "display": {
+        "size": "15.6 inch",
+        "resolution": "1920x1080",
+        "type": "IPS"
+      }
+    },
+    "reviews": [
+      {
+        "rating": 5,
+        "comment": "Excellent laptop!",
+        "author": "Alice"
+      },
+      {
+        "rating": 4,
+        "comment": "Good performance",
+        "author": "Bob"
+      }
+    ],
+    "tags": ["laptop", "gaming", "professional"]
+  },
+  {
+    "id": 2,
+    "name": "Wireless Mouse",
+    "price": 29.99,
+    "category": "Accessories",
+    "inStock": false,
+    "specifications": {
+      "connectivity": "Bluetooth",
+      "battery": "Rechargeable",
+      "dpi": 1600
+    },
+    "reviews": [],
+    "tags": ["mouse", "wireless"]
+  }
+]
